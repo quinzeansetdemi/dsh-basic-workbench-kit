@@ -4,4 +4,7 @@
 - 建立 DSH 基础工作台入门文档。
 - 增加安装、首次启动、环境检查、AGENTS 模板和 Workspace 建议。
 - 增加能力登记、实践经验、模板、扩展入口和第三方组件归属规则。
-- 首版不捆绑或自动安装第三方组件；DSH 具体安装命令需按官方当前文档核验。
+- 核对 DeepSeek Harness 官方源码仓库、CLI README、Headless README 与安全说明。
+- 补充官方 npm CLI 首次启动路径、模型配置与 Workspace 选择步骤。
+- 明确 Developer Preview、安全边界和源码 Node.js 版本声明的适用范围。
+- 尚未在干净 Windows 环境中完成实机安装；不将文档核验描述为实机验收。
