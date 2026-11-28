@@ -6,6 +6,8 @@
 
 ## 快速开始
 
+**懒人入口：** [DSH 一键入门总控 Prompt（傻瓜版）](DSH-ONE-PROMPT.md) —— 将其中的 Prompt 复制给已启动的 DSH，即可让它读取本 Kit 并按步骤初始化工作台。
+
 1. [安装指南](01-getting-started/installation-guide.md)
 2. [首次启动](01-getting-started/first-launch.md)
 3. [环境检查](01-getting-started/environment-check.md)
