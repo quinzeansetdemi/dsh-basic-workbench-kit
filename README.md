@@ -5,6 +5,7 @@
 **定位：可理解、可检查、可逐步扩展的起点；不是“一键安装所有工具”的脚本，也不是某个个人系统的完整复制品。**
 
 ## 快速开始
+
 1. [安装指南](01-getting-started/installation-guide.md)
 2. [首次启动](01-getting-started/first-launch.md)
 3. [环境检查](01-getting-started/environment-check.md)
@@ -12,7 +13,16 @@
 5. [Workspace 结构](02-workbench-baseline/workspace-layout.md)
 6. [通用 AGENTS 模板](02-workbench-baseline/AGENTS.template.md)
 
+## 官方 DSH 来源
+
+- [DeepSeek Harness 官方源码仓库](https://github.com/DeepSeek-ai/deepseek-harness)
+- [DeepSeek Harness 官方文档](https://deepseek-harness.github.io/deepseek-harness/)
+- [官方安全说明](https://github.com/DeepSeek-ai/deepseek-harness/blob/master/SAFETY.zh.md)
+
+DSH 当前处于 Developer Preview。安装前请阅读官方安全说明，并按实际使用的发行版本核对运行环境要求。
+
 ## 目录
+
 | 目录 | 内容 |
 |---|---|
 | 01-getting-started | 安装、首次启动、环境检查 |
@@ -23,6 +33,7 @@
 | 06-reference | 组件来源、许可证与术语 |
 
 ## 使用原则
+
 - 先跑通基础工作台，再增加能力。
 - Plugin、Skill、MCP、软件依赖和云服务分别识别，不要混称为“插件”。
 - 按需启用、最小权限；先审查来源、许可和数据流，再安装。
