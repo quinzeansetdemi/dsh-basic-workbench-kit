@@ -1,0 +1,43 @@
+schema_version: "1.0"
+capabilities:
+  - name: ""
+    category: "plugin" # plugin | skill | mcp_server | python_package | node_package | standalone_software | cloud_service | model | dataset
+    purpose: ""
+    source:
+      official_url: ""
+      maintainer: ""
+      repository: ""
+    version:
+      installed: ""
+      latest_checked: ""
+      commit_or_release: ""
+    license:
+      identifier: ""
+      terms_url: ""
+      redistribution_allowed: "unknown"
+      attribution_required: "unknown"
+    compatibility:
+      dsh_version: ""
+      operating_system: ""
+      runtime_requirements: []
+    permissions:
+      filesystem: []
+      network: []
+      accounts_or_tokens: []
+      data_leaves_device: "unknown"
+    lifecycle:
+      listed: false
+      downloaded: false
+      installed: false
+      enabled: false
+      reachable: false
+      tested: false
+      verified: false
+    validation:
+      test_method: ""
+      result: "not_tested"
+      evidence_ref: ""
+      limitations: []
+    maintenance:
+      uninstall_method: ""
+      status: "candidate" # candidate | active | deprecated | archived
