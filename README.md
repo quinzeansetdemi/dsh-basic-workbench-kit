@@ -6,7 +6,13 @@
 
 ## 快速开始
 
-**懒人入口：** [DSH 一键入门总控 Prompt（傻瓜版）](DSH-ONE-PROMPT.md) —— 将其中的 Prompt 复制给已启动的 DSH，即可让它读取本 Kit 并按步骤初始化工作台。
+## 只做一件事：复制 Prompt，发给 DSH
+
+打开 [DSH-ONE-PROMPT.md](DSH-ONE-PROMPT.md)，复制里面的完整 Prompt，粘贴发送给已经启动的 DSH。
+
+**剩下的交给 DSH：** 它会尝试自行下载本仓库、读取指南、检查环境并初始化工作台。你不需要手动下载仓库，也不需要自己在 DSH 中打开目录或寻找其他文档。
+
+> 前提：仓库对你可访问，且 DSH 具备网络访问和文件/终端操作能力。若缺少能力，DSH 会明确说明阻塞点。
 
 1. [安装指南](01-getting-started/installation-guide.md)
 2. [首次启动](01-getting-started/first-launch.md)
