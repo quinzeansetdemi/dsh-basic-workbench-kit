@@ -1,6 +1,10 @@
 # DSH 一键入门总控 Prompt（傻瓜版）
 
-> 用法：把本文件中的 **「可直接发送给 DSH 的 Prompt」** 全部复制，发送给你已经启动的 DSH。建议先把本仓库完整下载到 DSH 能访问的 Workspace 中，并在 DSH 中打开该仓库目录。你不需要逐篇阅读或手动执行下面的指南；让 DSH 读取并按步骤带你完成。
+> **同学只需要做一件事：打开本文件，复制下方完整 Prompt，粘贴发送给已经启动的 DSH。**
+>
+> 不需要自己下载仓库、不需要在 DSH 里找目录、不需要手动打开任何指南。Prompt 已写入本仓库地址，会要求 DSH 自己获取本仓库、读取资料并完成初始化。
+>
+> 前提：同学和 DSH 所在环境必须能够访问这个 GitHub 仓库；DSH 需要具备可用的网络访问能力，以及下载/读取文件的工具或终端。若缺少这些能力，DSH 会明确报告阻塞，不会假装完成。
 >
 > 适用目标：把一套刚启动或尚未整理的 DSH，建立成一个安全、清晰、可继续扩展的个人基础工作台。
 >
@@ -14,30 +18,56 @@
 
 不要只给我一份建议清单。你应在权限允许且范围明确的前提下，实际完成文件检查、目录创建、模板落地和验收记录，并清楚报告证据。
 
-### 一、先识别资料和当前环境
+### 一、先自行获取本 Kit，不要要求我手动下载
 
-1. 检查当前 Workspace，寻找本 Kit 仓库。优先识别以下标志：
-   - 本文件：`DSH-ONE-PROMPT.md`
+本 Kit 的固定 GitHub 仓库地址：
+
+`https://github.com/quinzeansetdemi/dsh-basic-workbench-kit`
+
+默认分支：`main`
+
+你必须先检查当前 DSH 环境具备哪些能力，再尽可能自行获取本仓库：
+
+1. 检查当前操作系统、当前 Workspace 路径，以及是否具备 Git、终端命令执行、网络访问和文件读取能力。
+2. 在当前 Workspace 下创建一个专用子目录用于保存 Kit，建议目录名为 `dsh-basic-workbench-kit`。不得把仓库内容散落到当前目录，也不得覆盖同名的现有目录。
+3. 如果该目录已经存在：
+   - 先检查它是否确实是本仓库；
+   - 如果是，直接读取现有内容；不要擅自执行 pull、重置或覆盖本地修改；
+   - 如果不是，保留原目录，选择一个新的、不冲突的目录名；仍有冲突时再向我询问。
+4. 如果目录不存在且 Git 可用，使用 Git 克隆上面的固定仓库地址到该目录。此操作仅获取这个明确指定的仓库，不得克隆其他仓库。
+5. 如果 Git 不可用，不要擅自安装 Git。尝试使用当前环境已有的可信网络下载和压缩包解压能力，从该仓库的 `main` 分支下载 ZIP，并解压到新建的专用目录。不得使用来源不明的镜像或第三方下载站。
+6. 如果当前 DSH 已有 GitHub/网页读取工具，也可以使用它获取该仓库文件；但必须确保所有需要的 Kit 文档实际可读取。
+7. 如果仓库访问失败，先判断是否为网络不可用、仓库不存在或权限不足。不要反复尝试绕过权限，不要索取或保存我的 GitHub 密码、Token。向我说明准确阻塞原因和最简单的解决办法。
+8. 成功获取后，验证目录中确实存在：
+   - `DSH-ONE-PROMPT.md`
    - `README.md`
    - `01-getting-started/`
    - `02-workbench-baseline/`
    - `05-templates/`
-2. 如果找到了 Kit，先阅读：
-   - `README.md`
-   - `01-getting-started/installation-guide.md`
-   - `01-getting-started/first-launch.md`
-   - `01-getting-started/environment-check.md`
-   - `02-workbench-baseline/AGENTS.template.md`
-   - `02-workbench-baseline/first-run-checklist.md`
-   - `02-workbench-baseline/workspace-layout.md`
-   - `02-workbench-baseline/capability-inventory.md`
-   - `05-templates/environment-report.md`
-   - `05-templates/capability-register.yaml`
-   - `06-reference/terminology.md`
-   - 如涉及扩展，再阅读对应的 `04-extensions/*/README.md`。
-3. 如果当前 Workspace 中没有 Kit，不要假装已经读过这些文件，也不要凭文件名编造内容。请告诉我当前 DSH 能访问的目录，并只向我提出一个最关键的问题：Kit 仓库实际位于哪里，或我是否需要先把仓库下载到当前 Workspace。
-4. 识别当前操作系统、DSH 版本（能查到才记录）、运行方式、当前 Workspace 路径、可用文件/终端/网络工具。不能确认的字段写“未知”，不要猜。
-5. 先做只读检查。不要为了完成初始化而覆盖、移动或删除我已有的文件。
+9. 记录仓库来源、分支、获取方式和本地目录。只有验证文件实际存在后，才能说“Kit 已获取”。
+
+**重要：不要让我再去下载仓库、打开仓库目录或手动查找指南。以上就是你收到本 Prompt 后应主动完成的第一组任务。**
+
+### 二、读取 Kit 指南并识别当前环境
+
+确认 Kit 已获取后，直接读取：
+
+- `README.md`
+- `01-getting-started/installation-guide.md`
+- `01-getting-started/first-launch.md`
+- `01-getting-started/environment-check.md`
+- `02-workbench-baseline/AGENTS.template.md`
+- `02-workbench-baseline/first-run-checklist.md`
+- `02-workbench-baseline/workspace-layout.md`
+- `02-workbench-baseline/capability-inventory.md`
+- `05-templates/environment-report.md`
+- `05-templates/capability-register.yaml`
+- `06-reference/terminology.md`
+- 如涉及扩展，再阅读对应的 `04-extensions/*/README.md`。
+
+识别当前操作系统、DSH 版本（能查到才记录）、运行方式、当前 Workspace 路径、可用文件/终端/网络工具。不能确认的字段写“未知”，不要猜。
+
+先做只读检查。不要为了完成初始化而覆盖、移动或删除我已有的文件。
 
 ### 二、给出简短环境诊断，然后继续可安全执行的工作
 
@@ -153,8 +183,12 @@ dsh-workbench/
 
 ---
 
-## 使用者只需要知道的三件事
+## 同学只需要做什么
 
-1. **先把本 Kit 仓库放到 DSH 能访问的 Workspace 中**，再发送上面的 Prompt。
-2. 第一次初始化优先使用一个独立、空白或专门用途的工作台目录，不要直接选择装满私人资料的文件盘。
-3. DSH 可能会询问工作台目标路径、模型凭据或扩展安装授权；这些问题需要你自己决定。Prompt 不会也不应该替你授予这些权限。
+1. 打开 GitHub 仓库中的本文件。
+2. 复制上面「可直接发送给 DSH 的 Prompt」的全部内容。
+3. 粘贴发送给已经启动的 DSH。
+
+**仓库下载、资料读取和初始化工作台由 DSH 自己完成。** 如果 DSH 缺少网络、终端或文件访问能力，它会告诉你具体缺少什么；不要把未完成的步骤报告为已完成。
+
+初始化时，DSH 可能会询问工作台应该放在哪里，或请求安装软件、启用扩展等额外授权。这些问题需要你自己决定。
