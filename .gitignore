@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*_credentials*
+*_secret*
+
+# Local machine files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Cache, temporary and runtime data
+.cache/
+tmp/
+temp/
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.venv/
+venv/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
